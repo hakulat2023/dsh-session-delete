@@ -76,7 +76,7 @@ The package is a DSH **bundle**: `package.json` declares `dsh.bundle.patch` and 
 plugin_manager install_bundle   target: /absolute/path/to/dsh-session-delete
 
 # or from GitHub, by tag, with the bundled CLI
-dsh plugin --profile desktop add github:hakulat2023/dsh-session-delete#v0.1.0
+dsh plugin --profile desktop add github:hakulat2023/dsh-session-delete#v0.2.1
 
 # or from the registry, once published
 dsh plugin --profile desktop add dsh-session-delete

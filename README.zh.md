@@ -67,7 +67,7 @@ DSH 只能「存档」——存档只是隐藏,并没有办法真正摆脱一个
 plugin_manager install_bundle   target: /absolute/path/to/dsh-session-delete
 
 # 或从 GitHub 按 tag 安装(自带 CLI)
-dsh plugin --profile desktop add github:hakulat2023/dsh-session-delete#v0.1.0
+dsh plugin --profile desktop add github:hakulat2023/dsh-session-delete#v0.2.1
 
 # 或发布到 registry 之后
 dsh plugin --profile desktop add dsh-session-delete

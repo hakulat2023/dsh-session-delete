@@ -94,7 +94,8 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Mounting the plugin row twice keeps the first `sessionDelete` service instead of failing on a
   duplicate `ctx.provide`.
 
-[Unreleased]: https://github.com/hakulat2023/dsh-session-delete/compare/v0.2.0...HEAD
+[Unreleased]: https://github.com/hakulat2023/dsh-session-delete/compare/v0.2.1...HEAD
+[0.2.1]: https://github.com/hakulat2023/dsh-session-delete/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/hakulat2023/dsh-session-delete/compare/v0.1.1...v0.2.0
 [0.1.1]: https://github.com/hakulat2023/dsh-session-delete/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/hakulat2023/dsh-session-delete/releases/tag/v0.1.0
